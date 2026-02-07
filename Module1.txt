@@ -1,0 +1,78 @@
+1.  What is a Program?
+Ans : A program is a set of instructions written in a programming language that tells a computer what to do.
+     These instructions are executed step by step to perform a specific task such as calculating numbers, displaying output, or storing data.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2.  Write a simple "Hello World" program in two different programming languages of
+your choice. Compare the structure and syntax.
+Ans . c++
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello World";
+    return 0;
+}
+
+JAVA : class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
+
+         C++	                 Java
+1.Uses header files  | 	 Uses classes
+2.cout for output    |	 System.out.println()
+3 Platform dependent |	 Platform independent
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+3. Explain in your own words what a program is and how it functions.
+Ans 	Programing is set of instruction that the computer follows to do specific task like displaying text, calculate numbers or managing data and etc....
+	    when i write a program, i am basically give the commands to the computer in a progrmming language. Those command is arranged step by step to tell 
+	    the computer what to do & in what order.
+   
+   -> Program Fuctions: 
+	    Written by humans: The programmer writes source code to solve a specific task or automate a process.
+	    Translated for the machine: The code is compiled or interpreted into machine language (binary) that the computer can execute.
+	    Executed by the computer: The processor follows the instructions in order—doing calculations, making decisions, moving data, or interacting with hardware.
+	    Gives output: Based on the input and logic, the program produces results—like displaying a message, saving a file, or performing a transaction.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+4. What is Programming? 
+Ans : Programming is the process of writing instructions (code) that a computer can understand and execute to perform specific tasks. It involves using programming languages like C, Python, or Java to solve problems or automate processes.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+5.What are the key steps involved in the programming process? 
+Ans : 1.Understanding the problem
+
+      2.Designing the solution (algorithm / flowchart)
+
+      3.Writing the code
+
+      4.Compiling and running the program
+
+      5.Testing and debugging
+
+      6.Maintenance and improvement
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+6.Types of Programming Languages
+Ans : 1.Low-level languages (Machine language, Assembly)
+
+      2.High-level languages (Java, Python, C++)
+
+      3.Scripting languages (JavaScript, Python)
+
+      4.Object-Oriented languages (Java, C++)
+
+      5.Functional languages (Scala)
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+7.What are the main differences between high-level and low-level programminglanguages?
+Ans : 	  High-Level	    Low-Level
+	1.Easy to read	  Hard to read
+	2.User friendly	  Machine dependent
+	3.Example: Java	  Example: Assembly
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+8.
